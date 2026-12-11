@@ -6,6 +6,10 @@ A collection of hands-on Python notebooks for learning machine learning. Each st
 
 - [Gaussian Naive Bayes on the MAGIC Gamma Telescope dataset](Supervised/NaiveBayes/gaussian-naive-bayes-magic.ipynb) — a study in progress on classifying simulated telescope events as gamma-ray signal or hadronic background.
 
+## Datasets
+
+- [MAGIC Gamma Telescope on Hugging Face](https://huggingface.co/datasets/robertishimurasousa/magic-gamma-telescope) — Parquet version of the original UCI dataset used in the Gaussian Naive Bayes study.
+
 ## Getting started
 
 From the repository root, create and activate a virtual environment, then install the project dependencies.
