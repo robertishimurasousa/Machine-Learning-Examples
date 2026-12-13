@@ -12,6 +12,16 @@ A collection of hands-on Python notebooks for learning machine learning. Each st
 
 ## Getting started
 
+### VS Code Dev Container
+
+1. Start Docker and open this repository in VS Code with the Dev Containers extension installed.
+2. Run **Dev Containers: Reopen in Container** from the Command Palette. The [container configuration](.devcontainer/devcontainer.json) pins the [Python Data Science image](https://github.com/robertishimurasousa/dev-environments) by digest and installs `requirements.txt` on creation.
+3. Open the notebook. Under **Select Kernel → Python Environments**, choose `/opt/venv/bin/python` (Python 3.12). Run all cells with an internet connection to load the dataset from Hugging Face.
+
+After changing `requirements.txt`, run `python -m pip install -r requirements.txt` in the container terminal or select **Dev Containers: Rebuild Container**.
+
+### Local virtual environment (optional alternative)
+
 From the repository root, create and activate a virtual environment, then install the project dependencies.
 
 ```bash
