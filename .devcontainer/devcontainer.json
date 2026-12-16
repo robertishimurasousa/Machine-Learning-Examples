@@ -1,7 +1,10 @@
 {
   "name": "Machine Learning Examples",
-  "image": "ghcr.io/robertishimurasousa/dev-python-data-science:latest",
-  "runArgs": ["--name", "dev-machine-learning-examples", "--pull=always"],
+  "dockerComposeFile": "compose.yaml",
+  "service": "examples",
+  "runServices": ["examples"],
+  "shutdownAction": "none",
+  "workspaceFolder": "/workspaces/machine-learning-examples",
   "postCreateCommand": "python -m pip install -r requirements.txt && python -m pip check",
   "waitFor": "postCreateCommand"
 }
